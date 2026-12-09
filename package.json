@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@lernapps/app-templates": "0.39.0",
-    "@lernapps/tooling": "0.24.0",
+    "@lernapps/tooling": "0.24.1",
     "vite-plus": "1.4.0"
   },
   "overrides": {
