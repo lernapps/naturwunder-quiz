@@ -9,7 +9,7 @@
     "check": "lernapps check"
   },
   "devDependencies": {
-    "@lernapps/app-templates": "0.45.1",
+    "@lernapps/app-templates": "0.45.5",
     "@lernapps/tooling": "0.26.6",
     "vite-plus": "1.4.0"
   },
